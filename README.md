@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="URL_DA_SUA_IMAGEM_AQUI" alt="Olá, eu sou o Jailson Silva - Backend Developer, Java, Python e IA & Engenharia de Prompts" width="100%" />
-
+<img src="./banner-readme.jpg" alt="Olá, eu sou o Jailson Silva - Backend Developer, Java, Python e IA & Engenharia de Prompts" width="100%" />
 📍 São Paulo, SP • Foco em Backend, APIs, Automação com IA e Aplicações Mobile/Web
 
 [![GitHub](https://img.shields.io/badge/GitHub-jailson--silva32-181717?style=for-the-badge&logo=github)](https://github.com/jailson-silva32)
