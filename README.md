@@ -1,8 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Jailson Silva 👋
-
-**Backend Developer • Java • Python • Inteligência Artificial & Engenharia de Prompts**
+<img src="URL_DA_SUA_IMAGEM_AQUI" alt="Olá, eu sou o Jailson Silva - Backend Developer, Java, Python e IA & Engenharia de Prompts" width="100%" />
 
 📍 São Paulo, SP • Foco em Backend, APIs, Automação com IA e Aplicações Mobile/Web
 
@@ -46,17 +44,6 @@ Sou desenvolvedor com foco em **Backend**, **Python**, **Java** e **Inteligênci
 * **[-iFood-AI-Feedback-Service](https://github.com/jailson-silva32/-iFood-AI-Feedback-Service):** Serviço em Python voltado para processamento de feedbacks com LLMs e Engenharia de Prompts para retornar respostas estruturadas em JSON.
 * **[segundo-cerebro-engenharia-prompts-ia](https://github.com/jailson-silva32/segundo-cerebro-engenharia-prompts-ia):** Repositório com guia de estudos, mapa mental e materiais sobre engenharia de prompts e IA.
 * **Rastreador & Overlay para Mobilidade (`com.tropadoxama.app`):** Aplicação Android em Kotlin com serviços em background, GPS e cálculo de métricas de corrida em tempo real.
-
----
-
-## 📊 Estatísticas no GitHub
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=jailson-silva32&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jailson-silva32&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-
-</div>
 
 ---
 
