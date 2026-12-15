@@ -1,75 +1,67 @@
-<h2 align="center">
- Óla! eu sou o Jailson 👋<br><br>🎯 Programador Full-Stack apaixonado por tecnologia e inovação.  <br>💡 Experiência com **JavaScript, Node.js, Java e Microsoft Azure**.  <br>🚀 Sempre em busca de aprender e compartilhar conhecimento.  <br>
+<div align="center">
 
-###
+# Olá, eu sou o Jailson Silva 👋
+
+**Backend Developer • Java • Python • Inteligência Artificial & Engenharia de Prompts**
+
+📍 São Paulo, SP • Foco em Backend, APIs, Automação com IA e Aplicações Mobile/Web
+
+[![GitHub](https://img.shields.io/badge/GitHub-jailson--silva32-181717?style=for-the-badge&logo=github)](https://github.com/jailson-silva32)
+
+</div>
+
+---
+
+## 🧠 Sobre Mim
+
+Sou desenvolvedor com foco em **Backend**, **Python**, **Java** e **Inteligência Artificial**. Venho construindo projetos práticos envolvendo LLMs, extração de dados estruturados com **Engenharia de Prompts**, automação de fluxos e desenvolvimento mobile/backend, sempre aprofundando meus estudos na **DIO** e em projetos pessoais.
+
+---
+
+## 🚀 O Que Venho Estudando e Praticando
+
+* **Inteligência Artificial & Engenharia de Prompts:** Estruturação de prompts, extração de JSON estruturado com LLMs e aplicações práticas de IA generativa.
+* **Python para Backend & IA:** Desenvolvimento de serviços, manipulação de dados, integração com modelos de linguagem e automação.
+* **Java & Arquitetura Backend:** Lógica de negócios, APIs, orientação a objetos e boas práticas de desenvolvimento.
+* **Android & Serviços em Tempo Real (Kotlin):** Desenvolvimento de funcionalidades em segundo plano, serviços de acessibilidade, rastreamento GPS e overlays.
+
+---
+
+## 🛠️ Tecnologias & Ferramentas
+
+* **Backend & Linguagens:**
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+  ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+* **IA, Dados & Ferramentas:**
+  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+  ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+  ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
+---
+
+## 💡 Projetos em Destaque
+
+* **[-iFood-AI-Feedback-Service](https://github.com/jailson-silva32/-iFood-AI-Feedback-Service):** Serviço em Python voltado para processamento de feedbacks com LLMs e Engenharia de Prompts para retornar respostas estruturadas em JSON.
+* **[segundo-cerebro-engenharia-prompts-ia](https://github.com/jailson-silva32/segundo-cerebro-engenharia-prompts-ia):** Repositório com guia de estudos, mapa mental e materiais sobre engenharia de prompts e IA.
+* **Rastreador & Overlay para Mobilidade (`com.tropadoxama.app`):** Aplicação Android em Kotlin com serviços em background, GPS e cálculo de métricas de corrida em tempo real.
+
+---
+
+## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jailson-silva32&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=pt-br&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jailson-silva32&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=jailson-silva32&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jailson-silva32&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+
 </div>
 
-###
-
-<img align="right" height="150" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.instagram.com/jailson_silva5/#" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="jailson.siva@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/jailson-fernando-dev/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://wa.me/11988418268" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
-  <a href="jailson2013.silva@hotmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="microsoft-outlook logo"  />
-  </a>
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jailson-silva32/jailson-silva32/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jailson-silva32/jailson-silva32/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/jailson-silva32/jailson-silva32/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+---
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/jailson-silva32/count.svg?"  />
-</div>
 
-###
+⚡ *"Construindo soluções backend e aplicações inteligentes com foco em consistência e evolução contínua."*
+
+</div>
