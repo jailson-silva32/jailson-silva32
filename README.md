@@ -1,53 +1,38 @@
+<!-- BANNER TOPO -->
 <div align="center">
-
-<img src="./banner-readme.jpeg" alt="Olá, eu sou o Jailson Silva - Backend Developer, Java, Python e IA & Engenharia de Prompts" width="100%" />
-📍 São Paulo, SP • Foco em Backend, APIs, Automação com IA e Aplicações Mobile/Web
-
-[![GitHub](https://img.shields.io/badge/GitHub-jailson--silva32-181717?style=for-the-badge&logo=github)](https://github.com/jailson-silva32)
-
+  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:7C3AED&height=200&section=header&text=Backend%20%26%20AI%20Engineering&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Scalable%20Systems%20%E2%80%A2%20Distributed%20Architecture%20%E2%80%A2%20Intelligent%20Pipelines&descSize=16&descAlignY=60](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:7C3AED&height=200&section=header&text=Backend%20%26%20AI%20Engineering&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Scalable%20Systems%20%E2%80%A2%20Distributed%20Architecture%20%E2%80%A2%20Intelligent%20Pipelines&descSize=16&descAlignY=60)" width="100%" />
 </div>
 
----
-
-## 🧠 Sobre Mim
-
-Sou desenvolvedor com foco em **Backend**, **Python**, **Java** e **Inteligência Artificial**. Venho construindo projetos práticos envolvendo LLMs, extração de dados estruturados com **Engenharia de Prompts**, automação de fluxos e desenvolvimento mobile/backend, sempre aprofundando meus estudos na **DIO** e em projetos pessoais.
-
----
-
-## 🚀 O Que Venho Estudando e Praticando
-
-* **Inteligência Artificial & Engenharia de Prompts:** Estruturação de prompts, extração de JSON estruturado com LLMs e aplicações práticas de IA generativa.
-* **Python para Backend & IA:** Desenvolvimento de serviços, manipulação de dados, integração com modelos de linguagem e automação.
-* **Java & Arquitetura Backend:** Lógica de negócios, APIs, orientação a objetos e boas práticas de desenvolvimento.
-* **Android & Serviços em Tempo Real (Kotlin):** Desenvolvimento de funcionalidades em segundo plano, serviços de acessibilidade, rastreamento GPS e overlays.
-
----
-
-## 🛠️ Tecnologias & Ferramentas
-
-* **Backend & Linguagens:**
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-  ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-* **IA, Dados & Ferramentas:**
-  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-  ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-  ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-
----
-
-## 💡 Projetos em Destaque
-
-* **[-iFood-AI-Feedback-Service](https://github.com/jailson-silva32/-iFood-AI-Feedback-Service):** Serviço em Python voltado para processamento de feedbacks com LLMs e Engenharia de Prompts para retornar respostas estruturadas em JSON.
-* **[segundo-cerebro-engenharia-prompts-ia](https://github.com/jailson-silva32/segundo-cerebro-engenharia-prompts-ia):** Repositório com guia de estudos, mapa mental e materiais sobre engenharia de prompts e IA.
-* **Rastreador & Overlay para Mobilidade (`com.tropadoxama.app`):** Aplicação Android em Kotlin com serviços em background, GPS e cálculo de métricas de corrida em tempo real.
-
----
-
+<!-- BADGES PRINCIPAIS -->
 <div align="center">
-
-⚡ *"Construindo soluções backend e aplicações inteligentes com foco em consistência e evolução contínua."*
-
+  <img src="[https://img.shields.io/badge/Java-1D4ED8?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-1D4ED8?style=for-the-badge&logo=openjdk&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Python-1D4ED8?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-1D4ED8?style=for-the-badge&logo=python&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Distributed_Systems-0E7490?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Distributed_Systems-0E7490?style=for-the-badge&logo=apachekafka&logoColor=white)" />
 </div>
+
+<br/>
+
+### ⚡ Core Architecture & Systems
+
+| 🟢 Java & Spring Ecosystem | 🟣 Python & AI Engineering |
+| :--- | :--- |
+| • **Spring Boot** & Microservices Architecture | • **FastAPI** & High-Performance Async APIs |
+| • **Multi-threading**, Concurrency & JVM Tuning | • **LLM Integration**, RAG & Intelligent Agents |
+| • Event-Driven Systems & REST/gRPC APIs | • **Machine Learning** & Data Pipelines |
+
+<br/>
+
+### 🔄 Backend + AI System Pipeline
+
+```mermaid
+flowchart LR
+    Client([Client / App]) --> Gateway[API Gateway<br/>Java / Spring]
+    Gateway --> Broker[(Message Queue<br/>Kafka / RabbitMQ)]
+    Broker --> AI[AI Inference Engine<br/>Python / PyTorch / LLM]
+    AI --> DB[(Databases & Vector Stores<br/>PostgreSQL • Redis • Vector DB)]
+
+    style Gateway fill:#0D1117,stroke:#06B6D4,stroke-width:2px,color:#fff
+    style Broker fill:#0D1117,stroke:#1D4ED8,stroke-width:2px,color:#fff
+    style AI fill:#0D1117,stroke:#7C3AED,stroke-width:2px,color:#fff
+    style DB fill:#0D1117,stroke:#3B82F6,stroke-width:2px,color:#fff
